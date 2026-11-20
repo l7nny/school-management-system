@@ -2,9 +2,10 @@ namespace FaithwordSMS.Api.Auth.Models
 {
     public enum Role
     {
-        Director,
-        Teacher,
-        Parent
+        None = 0,
+        Director = 1,
+        Teacher = 2,
+        Parent = 3
     }
 }
 
