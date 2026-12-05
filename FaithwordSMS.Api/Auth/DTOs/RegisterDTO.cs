@@ -1,11 +1,12 @@
 namespace FaithwordSMS.Api.DTOs
 {
-    public class RegisterDTO
+    public class RegisterDto
 
     {
-        public required string FullName;
-        public required int Password;
-        public  required string Role;
+        public string FullName { get; set; } = string.Empty;
+        public string Phonenumber { get; set; } = string.Empty;
+        public string Password { get; set; } = string.Empty;
+        public string Role { get; set; } = string.Empty;
     }
 
 }
