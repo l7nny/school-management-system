@@ -1,9 +1,13 @@
+using FaithwordSMS.Api.Auth.Models;
+
 namespace FaithwordSMS.Api.Auth.DTOs
 {
-    public class AuthResponsoDto
+    public class AuthResponseDto
     {
-        string FullName { get; set; } = string.Empty;
-        string Role { get; set; } = string.Empty;
+        public string FullName { get; set; } = string.Empty;
+         public Role Role { get; set; } 
+         public string Token  { get; set; } = string.Empty;
+         
 
     }
 
